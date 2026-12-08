@@ -5,7 +5,7 @@ order: 4
 ---
 
 # Mohamed F. Razzk
-## Senior Cybersecurity Architect | onebank  
+## Enterprise Cybersecurity Principal Architect – SbD Manager | VOIS  
 
 ### Education
 - Computer and Systems Engineering - Ain Shams University
@@ -14,6 +14,8 @@ order: 4
 
 
 ### Certifications
+- Certified Container Security Expert - Practical DevSecOps
+- Certified DevSecOps Professional - Practical DevSecOps
 - Certified Security Architect - Infosec Institute
 - Certified SIEM Architecture and Process - Infosec Institute
 - Certified Network Forensics Engineer - Infosec Institute
